@@ -1,6 +1,6 @@
 import './globals.css';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://empathie.vercel.app';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://empathie-nishitenma.vercel.app';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
