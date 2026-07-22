@@ -10,6 +10,7 @@ export const metadata = {
   openGraph: { title: 'Empathie（エンパティ）｜大阪・西天満のフレンチ', description: '北新地・淀屋橋・東梅田から徒歩圏内。日本の旬食材と伝統的なフランス料理を楽しむカウンターフレンチ。', url: '/', siteName: 'Empathie（エンパティ）', locale: 'ja_JP', type: 'website' },
   twitter: { card: 'summary', title: 'Empathie（エンパティ）｜大阪・西天満のフレンチ', description: '営業時間、コース、予約、アクセスのご案内。' },
   robots: { index: true, follow: true },
+  verification: { google: 'ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM' },
 };
 
 export default function RootLayout({ children }) {
