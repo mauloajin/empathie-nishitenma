@@ -1,8 +1,9 @@
+import "./google-name.css";
 import './globals.css';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://empathie-nishitenma.vercel.app';
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: 'Empathie（エンパティ）｜大阪・西天満、北新地のフレンチ',
   description: 'Empathie（エンパティ）は大阪市北区西天満のフレンチレストラン。日本の旬食材とフランス料理の伝統技法を融合したおまかせコース、営業時間、予約、アクセスをご案内します。',
@@ -16,3 +17,5 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return <html lang="ja"><body>{children}</body></html>;
 }
+
+export const metadata = {...originalMetadata, title:"Empathie エンパティ", openGraph:{...originalMetadata.openGraph,title:"Empathie エンパティ"},twitter:{...originalMetadata.twitter,title:"Empathie エンパティ"}};
